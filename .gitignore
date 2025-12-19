@@ -18,9 +18,6 @@
 .env.test.local
 .env.production.local
 
-# API keys and configuration
-src/settings.js
-
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
