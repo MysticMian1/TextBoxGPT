@@ -1,0 +1,54 @@
+.formatted-text-editor {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.toolbar {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  background: #f8f8f8;
+  display: flex;
+  gap: 8px;
+}
+
+.toolbar-button {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.toolbar-button:hover {
+  background: #e8e8e8;
+}
+
+.toolbar-button:active {
+  background: #d0d0d0;
+}
+
+.editor-content {
+  min-height: 300px;
+  padding: 12px;
+  outline: none;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-y: auto;
+}
+
+.editor-content:empty:before {
+  content: attr(data-placeholder);
+  color: #999;
+  pointer-events: none;
+}
+
+.editor-content strong {
+  font-weight: bold;
+}
+
